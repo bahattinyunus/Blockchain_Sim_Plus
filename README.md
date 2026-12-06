@@ -121,3 +121,7 @@ Lütfen `CONTRIBUTING.md` dosyasını okuyun ve Pull Request göndermekten çeki
 
 ---
 *Copyright © 2025 Enes Eken. Apache License 2.0 ile lisanslanmıştır.*
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
